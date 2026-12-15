@@ -37,7 +37,7 @@ The app must be served over HTTP: ES modules and the service worker do not work 
 
 ## Data source and release
 
-`data/` holds source material only, not loaded at runtime: the Tetun-English lexicon (`.rtf` and the `Tetun - English/` Lexique Pro project, marked © Dili Institute of Technology 2011, by Catharina Williams-van Klinken), a LIFT XML spec PDF, and two CSVs. The word list was compiled from it by a learner. No permission to reuse it is recorded, and the lexicon files are in the public repo. Peter chose on 2026-11-21 to publish the app anyway so the dictionary author can try it, and asked her for permission and a licence preference by email (tracker issue `TETUN-013`). Until she answers, do not add licence text for the word data. If she objects, take the site down (command above) and remove the files she names.
+`data/` holds source material only, not loaded at runtime: the Tetun-English lexicon (`.rtf` and the `Tetun - English/` Lexique Pro project, marked © Dili Institute of Technology 2011, by Catharina Williams-van Klinken), a LIFT XML spec PDF, and two CSVs. The word list was compiled from it by a learner. On 10 December 2026 Catharina Williams-van Klinken gave permission, on behalf of DIT, to use the dictionary data under CC BY-SA 4.0 (tracker issue `TETUN-013`). The word data (`content/words.json` and the DIT files in `data/`) is therefore CC BY-SA 4.0, described in `DATA-LICENCE.md`; the code is MIT (`LICENCE`). Keep the credit to her and DIT in `index.html`, `README.md` and `DATA-LICENCE.md` whenever those files change, and keep any new word data under the same licence.
 
 ## Hosting
 

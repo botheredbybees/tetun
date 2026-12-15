@@ -57,8 +57,10 @@ The word lists live in `content/words.json`: `topics`, `lessons` and `entries`. 
 
 Plain HTML, CSS and JavaScript (ES modules), a service worker and a web app manifest. No frameworks and no dependencies.
 
-## A note on accuracy and credit
+## Credit and licence
+
+The words come from the Tetun-English interactive dictionary by Catharina Williams-van Klinken, © Dili Institute of Technology. DIT has kindly given permission for the word data to be shared under the [Creative Commons Attribution-ShareAlike 4.0 licence (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/). You are welcome to reuse and adapt it, as long as you credit the dictionary and DIT and share your version under the same licence. See [DATA-LICENCE.md](DATA-LICENCE.md) for what it covers and a suggested credit line.
+
+The code is under the MIT licence: see [LICENCE](LICENCE).
 
 These lists were put together by a learner, for a learner. Corrections from Tetun speakers are very welcome, so please open an issue or a pull request, or use "Report a mistake" in the app.
-
-The words come from the Tetun-English interactive dictionary by Catharina Williams-van Klinken, © Dili Institute of Technology. The licence for the word data has not yet been agreed with its author, so until it is, please do not treat the word list as free to reuse.
